@@ -1,5 +1,5 @@
 """
-Alpha Testnet features for OpenGradient SDK.
+Alpha Testnet features for OpenGradient SDK
 
 This module contains features that are only available on the Alpha Testnet,
 including on-chain ONNX model inference, workflow management, and ML model execution.
